@@ -1,0 +1,228 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('john-adams-1xIN4FMR78A-unsplash.jpg') center/cover no-repeat;
+    color: white;
+    padding: 3rem 2rem;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: 2rem;
+    align-items: center;
+}
+
+.hero h1 {
+    color: #7b2d8e;
+    font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+    font-family: 'Times New Roman', Times, serif;
+    font-style: normal;
+    font-weight: bold;
+    text-shadow: 2px 2px 0px #1a1a6e, 3px 3px 6px rgba(0, 0, 0, 0.7);
+    line-height: 1.2;
+}
+
+.hero-text {
+    text-align: left;
+}
+
+.hero-text p {
+    font-size: clamp(0.8rem, 1.2vw, 0.95rem);
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/*BUTTONS*/
+.btn {
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hero button */
+.hero-btn {
+    background-color: #e6a817;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+}
+
+.hero-btn:hover {
+    background-color: #f5e6b8;
+    color: #333;
+}
+
+/* Card button */
+.card-btn {
+    background-color: #e6a817;
+    color: white;
+    margin: 0.3rem 0.8rem 0.8rem;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.65rem;
+    align-self: flex-start;
+}
+
+.card-btn:hover {
+    background-color: #f5e6b8;
+    color: #333;
+}
+
+/* PROGRAM CARDS GRID — RESPONSIVE WITHOUT MEDIA QUERIES */
+.program-grid {
+    padding: 1.5rem;
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+}
+
+/* PROGRAM CARD — NO HOVER*/
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Card image wrapper with overlay title */
+.card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    margin: 1.5rem 1.5rem 0;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.card-img-wrapper h3 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 0.5rem 0.8rem;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.card p {
+    padding: 0.5rem 0.8rem;
+    color: #444;
+    font-size: 0.65rem;
+    line-height: 1.4;
+    text-align: justify;
+    flex-grow: 1;
+}
+
+/* ============================================
+   COURSE GALLERY GRID — RESPONSIVE WITHOUT MEDIA QUERIES
+   ============================================ */
+.gallery {
+    padding: 2rem;
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+}
+
+/* ============================================
+   COURSE CARD
+   ============================================ */
+.course {
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.course-img-wrapper {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    overflow: hidden;
+    height: 180px;
+}
+
+.course-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+/* IMAGE SCALE EFFECT ON HOVER (required: 1.2 zoom) */
+.course:hover .course-img-wrapper {
+    overflow: visible;
+}
+
+.course-img-wrapper img:hover {
+    transform: scale(1.2);
+}
+
+.course h4 {
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #333;
+}
+
+/* HIDDEN INFO — APPEARS ON HOVER */
+.meta {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+    color: #555;
+    font-size: 0.8rem;
+    margin-top: 0.3rem;
+}
+
+.course:hover .meta {
+    opacity: 1;
+    max-height: 60px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+    background: #444;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+}
